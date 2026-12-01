@@ -1,120 +1,61 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
 
+import Card from "./components/Card"
+import ProductCard from "./components/ProductCard"
+import StudentCard from "./components/StudentCard"
 function App() {
-  const [count, setCount] = useState(0)
+  
 
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+      <h1>Welcome to Concepts</h1>
+      <div className="container">
+        <div className="row">
+          <div className="col-md-4">
+            <Card title="Todays match Nz vs India" description="This is a simple card. lorem ipsum dolor sit amet." />
+          </div>
+          <div className="col-md-4">
+            <Card title="Todays match Nz vs India" description="This is a simple card. lorem ipsum dolor sit amet." />
+          </div>
+          <div className="col-md-4">
+            <Card title="Todays match Nz vs India" description="This is a simple card. lorem ipsum dolor sit amet." />
+          </div>
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+      </div>
 
-      <div className="ticks"></div>
+      <hr>
+      </hr>
+      <div className="container">
+        <div className="row">
+          <div className="col-md-6">
+            <StudentCard name="Sonal Kumbhar" course="React" duration="3 months" status="Active" />
+          </div>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+          <div className="col-md-6">
+            <StudentCard name="Neha Marathe" course="marn" duration="2 months" status="deactive" />
+          </div>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+          <div className="col-md-6">
+            <StudentCard name="Sanika Lad" course="html" duration="1 months" status="Active" />
+          </div>
+
+          <div className="col-md-6">
+            <StudentCard name="Omkar patil" course="css" duration="4 months" status="deactive" />
+          </div> 
+        </div>
+      </div>
+      
+   <div className="container">
+    <div className="row">
+      <div className="col-md-6">
+        <ProductCard image="https://media.istockphoto.com/id/520700958/photo/beautiful-flowers-background.jpg?s=612x612&w=0&k=20&c=A7WF8MScj3YNBTA-qFQEKm-Xphzmi_mfaOqjq27--j4=" productName="Flower" price={10} available={true} />
+      </div>
+
+      <div className="col-md-6">
+        <ProductCard image="https://img.magnific.com/free-photo/colorful-chrysanthemums_181624-17258.jpg?semt=ais_hybrid&w=740&q=80" productName="Flower" price={10} available={true} />
+      </div>
+    </div>
+   </div>
+      
     </>
   )
 }
