@@ -1,12 +1,12 @@
 import React from 'react'
 
-const Productmodal = ({ id, title, productname, description}) => {
+const Productmodal = ({ id, title, productname, description, buttonname}) => {
   return (
     <div>
        
 
 <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target={`#modal-${id}`}>
-  Launch demo modal
+  {buttonname}
 </button>
 
 
@@ -20,6 +20,7 @@ const Productmodal = ({ id, title, productname, description}) => {
       <div class="modal-body">
         <p><strong>Name:</strong> {productname}</p>
         <p><strong>Description:</strong> {description}</p>
+        <p><strong>Button Name:</strong> {buttonname}</p>
       </div>
       <div class="modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>

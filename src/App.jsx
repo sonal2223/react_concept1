@@ -168,6 +168,7 @@ const employees =[
                 title="Product 1"
                 productname="Laptop"
                 description="This is a high-performance laptop."
+                buttonname="Buy Now"
             />
         </div>
 
@@ -177,6 +178,7 @@ const employees =[
                 title="Product 2"
                 productname="Mobile"
                 description="This is a latest smartphone."
+                buttonname="Add to Cart"
             />
         </div>
 
@@ -186,6 +188,7 @@ const employees =[
                 title="Product 3"
                 productname="Headphones"
                 description="These are wireless headphones."
+                buttonname="View Details"
             />
         </div>
 
