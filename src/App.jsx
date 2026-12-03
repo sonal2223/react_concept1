@@ -6,43 +6,105 @@ import Accordian from "./components/Accordian"
 import ProgressBar from "./components/ProgressBar"
 import EmployeeTable from "./components/EmployeeTable"
 import Productmodal from "./components/Productmodal"
+import OnlineStudentProps from "./components/OnlineStudentProps"
+import Employeesdetails from "./components/Employeesdetails"
+import ArrayListProps from "./components/ArrayListProps"
+import MyButtonFunctionProps from "./components/MyButtonFunctionProps"
+import DisplayStudentName from "./components/DisplayStudentName"
+import BooleanButtonDisable from "./components/BooleanButtonDisable"
+import PassingNullProps from "./components/PassingNullProps"
 function App() {
-const employees =[
-  {
-    id:1,
-    name:"Sonal Kumbhar",
-    designation:"React Developer",
-    salary:50000
+  // const employees =[
+  //   {
+  //     id:1,
+  //     name:"Sonal Kumbhar",
+  //     designation:"React Developer",
+  //     salary:50000
 
-  },
-  {
-    id:2,
-    name:"Samruddhi Shinde",
-    designation:"java Developer",
-    salary:55000
+  //   },
+  //   {
+  //     id:2,
+  //     name:"Samruddhi Shinde",
+  //     designation:"java Developer",
+  //     salary:55000
 
-  },
-  {
-    id:3,
-    name:"Sanika Lad",
-    designation:"CSS Developer",
-    salary:60000
+  //   },
+  //   {
+  //     id:3,
+  //     name:"Sanika Lad",
+  //     designation:"CSS Developer",
+  //     salary:60000
 
-  },
-  {
-    id:4,
-    name:"Omkar Patil",
-    designation:"Frontend Developer",
-    salary:70000
+  //   },
+  //   {
+  //     id:4,
+  //     name:"Omkar Patil",
+  //     designation:"Frontend Developer",
+  //     salary:70000
 
+  //   }
+
+  // ]
+
+  const studentData = {
+    name: "Sonal Kumbhar",
+    rollNo: 1,
+    city: "Pune",
+    course: "React"
   }
 
-]
+  const studentData2 = {
+    name: "Samruddhi Shinde",
+    rollNo: 2,
+    city: "Mumbai",
+    course: "Marn"
+  }
+
+  const studentData3 = {
+    name: "Sanika Lad",
+    rollNo: 3,
+    city: "Nashik",
+    course: "Html"
+  }
+
+  const employeeData = {
+    name: "Sonal Kumbhar",
+    salary: 50000,
+    city: "Pune",
+    position: "React Developer"
+  }
+
+  const employeeData2 = {
+    name: "Samruddhi Shinde",
+    salary: 55000,
+    city: "Mumbai",
+    position: "Java Developer"
+  }
+  const employeeData3 = {
+    name: "Sanika Lad",
+    salary: 60000,
+    city: "Nashik",
+    position: "CSS Developer"
+  }
+
+  const techList = ["HTML", "CSS", "JAVA", "Python", "Node js", "Express js"];
+  const studList = ["sonal", "sami", "karan", "neha", "pratik", "khagesh"];
+
+  function showMessage1() {
+    alert("welcome to react.js");
+  }
+  function showMessage2() {
+    alert("welcome to node.js");
+  }
+
+  function displayStudent(name) {
+    alert("Student Name " + name);
+  }
 
   return (
     <>
       <h1>Welcome to Concepts</h1>
-      <div className="container">
+      {/* <div className="container">
         <div className="row">
           <div className="col-md-4">
             <Card title="Todays match Nz vs India" description="This is a simple card. lorem ipsum dolor sit amet." />
@@ -54,9 +116,9 @@ const employees =[
             <Card title="Todays match Nz vs India" description="This is a simple card. lorem ipsum dolor sit amet." />
           </div>
         </div>
-      </div>
+      </div> */}
 
-      <hr>
+      {/* <hr>
       </hr>
       <div className="container">
         <div className="row">
@@ -76,7 +138,7 @@ const employees =[
             <StudentCard name="Omkar patil" course="css" duration="4 months" status="deactive" />
           </div>
         </div>
-      </div>
+      </div> */}
 
       <div className="container">
         <div className="row">
@@ -96,7 +158,7 @@ const employees =[
             <div className="row">
 
               {/* Left Side - Accordion */}
-              <div className="col-md-6">
+              {/* <div className="col-md-6">
 
                 <h2>Frequently Asked Questions</h2>
 
@@ -112,10 +174,10 @@ const employees =[
                   content="React is a JavaScript library used to build interactive and reusable user interfaces."
                 />
 
-              </div>
+              </div> */}
 
               {/* Right Side - My Skills */}
-              <div className="col-md-6">
+              {/* <div className="col-md-6">
 
                 <h2>My Skills</h2>
 
@@ -137,14 +199,14 @@ const employees =[
                   color="warning"
                 />
 
-              </div>
+              </div> */}
 
             </div>
           </div>
         </div>
       </div>
-      
-      <hr></hr>
+
+      {/* <hr></hr>
       <div className="container">
         <div className="row">
           <h2>Employees Details</h2>
@@ -152,11 +214,11 @@ const employees =[
             <EmployeeTable employees ={employees} />
           </div>
         </div>
-      </div>
-
-      <hr />
+      </div> */}
 
 
+
+      {/* 
 <div className="container mt-4">
     <h2 className="text-center mb-4">Product Details</h2>
 
@@ -193,7 +255,84 @@ const employees =[
         </div>
 
     </div>
-</div>
+</div> */}
+
+
+      <div className="container bg-success text-dark">
+        <div className="row">
+          <div className="col-md-4">
+            <OnlineStudentProps student={studentData} />
+          </div>
+          <div className="col-md-4">
+            <OnlineStudentProps student={studentData2} />
+          </div>
+          <div className="col-md-4">
+            <OnlineStudentProps student={studentData3} />
+          </div>
+
+        </div>
+      </div>
+
+      <hr></hr>
+      <div className="container bg-warning text-dark">
+        <div className="row">
+          <div className="col-md-4">
+            <Employeesdetails employee={employeeData} />
+          </div>
+          <div className="col-md-4">
+            <Employeesdetails employee={employeeData2} />
+          </div>
+          <div className="col-md-4">
+            <Employeesdetails employee={employeeData3} />
+          </div>
+        </div>
+      </div>
+
+      <hr></hr>
+      <div className="container bg-dark text-white">
+        <div className="row">
+          <div className="col-md-6">
+            <ArrayListProps technologies={techList} />
+          </div>
+          <div className="col-md-6">
+            <ArrayListProps technologies={studList} />
+          </div>
+
+
+        </div>
+      </div>
+
+      <hr></hr>
+      <div className="container  ">
+        <div className="row">
+          <div className="col-md-2">
+            <MyButtonFunctionProps handleClick={showMessage1} />
+          </div>
+          <div className="col-md-2">
+            <MyButtonFunctionProps handleClick={showMessage2} />
+          </div>
+          <div className="col-md-2">
+            <DisplayStudentName name="sonal" showDetails={displayStudent} />
+          </div>
+          <div className="col-md-2">
+            <DisplayStudentName name="Neha" showDetails={displayStudent} />
+          </div>
+          <div className="col-md-2">
+            <BooleanButtonDisable isDisabled={false} />
+          </div>
+          <div className="col-md-2">
+            <BooleanButtonDisable isDisabled={true} />
+          </div>
+          <div className="col-md-2">
+            <PassingNullProps name={null}/>
+          </div>
+        </div>
+      </div>
+
+     
+      
+
+
 
 
     </>
